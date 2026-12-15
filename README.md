@@ -18,6 +18,18 @@ B.Tech CSE (AI & ML) student building computer vision, agentic AI and full-stack
 - 🛠️ Built 10+ projects across AI, machine learning and web development
 - 🧠 Strong in data structures and algorithms, OOP and problem-solving
 
+## Experience
+
+**AI/ML Intern, Confederation of Indian Industry (CII)**<br>
+Nov 2026 to Present | Delhi, India (Hybrid)
+
+**AI/ML Engineer Intern, Oxygen to Innovation (O2i Technologies)**<br>
+Aug 2026 to Oct 2026
+
+- Built real-time object detection and multi-object tracking for an autonomous drone system with YOLOX, ByteTrack and OpenCV
+- Integrated the vision pipeline with flight control over ArduPilot/MAVLink
+- Exposed control and telemetry through FastAPI services
+
 ## Achievements
 
 | Where | What |
