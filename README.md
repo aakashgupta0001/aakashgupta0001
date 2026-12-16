@@ -8,6 +8,7 @@
 
 B.Tech CSE (AI & ML) student building computer vision, agentic AI and full-stack applications
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0D9488?style=for-the-badge)](https://aakashguptaprofile.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aakashgupta0001)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aakashgupta76342@gmail.com)
 
