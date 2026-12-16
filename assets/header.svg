@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="A drone tracks a walking person, keeping the same ID when they pass behind a wall. Text reads: building computer vision, agentic AI, full-stack apps.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.w{animation:w 12s linear infinite}
+.s{animation:s 12s step-end infinite}
+.d{opacity:0;animation:d 12s step-end infinite}
+.b{animation:b 2s ease-in-out infinite alternate}
+.r{transform-box:fill-box;transform-origin:center;animation:r .18s linear infinite alternate}
+.l{transform-box:fill-box;transform-origin:50% 0;animation:l .5s ease-in-out infinite alternate}
+.m{animation-direction:alternate-reverse}
+.p{opacity:0;animation:p 12s step-end infinite}
+.c{animation:c 4s infinite}
+.k{animation:k 1s step-end infinite}
+.p2,.p2 .c{animation-delay:4s}
+.p3,.p3 .c{animation-delay:8s}
+@keyframes w{50%{transform:translateX(300px)}}
+@keyframes s{0%{opacity:1}19.2%{opacity:0}29.2%{opacity:1}70.8%{opacity:0}80.8%{opacity:1}}
+@keyframes d{0%{opacity:0}19.2%{opacity:1}29.2%{opacity:0}70.8%{opacity:1}80.8%{opacity:0}}
+@keyframes b{to{transform:translateY(5px)}}
+@keyframes r{to{transform:scaleX(.35)}}
+@keyframes l{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes p{0%{opacity:1}33.333%{opacity:0}}
+@keyframes c{0%{transform:translateX(0);animation-timing-function:steps(15)}35%,80%{transform:translateX(240px);animation-timing-function:steps(15)}98%,100%{transform:translateX(0)}}
+@keyframes k{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.p1{opacity:1}.p1 .c{transform:translateX(240px)}}
+</style>
+<defs><clipPath id="a"><rect x="40" y="90" width="262" height="50"/></clipPath>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2dd4bf" stop-opacity=".35"/><stop offset="1" stop-color="#2dd4bf" stop-opacity=".03"/></linearGradient></defs>
+<rect width="840" height="220" rx="12" fill="#0d1b2a"/>
+<text x="40" y="84" font-size="16" fill="#8fa3b8">building</text>
+<g clip-path="url(#a)" font-size="26" font-weight="700" fill="#f1f5f9">
+<g class="p p1"><text x="40" y="122" textLength="240">computer vision</text><g class="c"><rect x="40" y="90" width="270" height="50" fill="#0d1b2a"/><rect class="k" x="43" y="99" width="3" height="29" fill="#2dd4bf"/></g></g>
+<g class="p p2"><text x="40" y="122" textLength="160">agentic AI</text><g class="c"><rect x="40" y="90" width="270" height="50" fill="#0d1b2a"/><rect class="k" x="43" y="99" width="3" height="29" fill="#2dd4bf"/></g></g>
+<g class="p p3"><text x="40" y="122" textLength="240">full-stack apps</text><g class="c"><rect x="40" y="90" width="270" height="50" fill="#0d1b2a"/><rect class="k" x="43" y="99" width="3" height="29" fill="#2dd4bf"/></g></g>
+</g>
+<path d="M420 188H812" stroke="#33475b" stroke-width="2"/>
+<g class="w"><path d="M490 50L450 187H530Z" fill="url(#g)"/>
+<g stroke="#f4a261" stroke-width="5" stroke-linecap="round" fill="none"><path d="M490 138V160"/><path class="l" d="M490 160V184"/><path class="l m" d="M490 160V184"/></g><circle cx="490" cy="128" r="7" fill="#f4a261"/></g>
+<rect x="610" y="104" width="50" height="83" rx="3" fill="#2a3d52"/><path d="M610 125H660M610 146H660M610 167H660M635 104V125M622 125V146M648 125V146M635 146V167M622 167V187M648 167V187" stroke="#0d1b2a" stroke-width="2"/>
+<g class="w"><g class="b"><path d="M468 38H512" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><rect x="479" y="34" width="22" height="13" rx="5" fill="#f1f5f9"/><circle cx="490" cy="46" r="4" fill="#2dd4bf"/><path d="M468 38V31M512 38V31" stroke="#cbd5e1" stroke-width="3"/><path class="r" d="M454 30H482" stroke="#8fa3b8" stroke-width="3"/><path class="r" d="M498 30H526" stroke="#8fa3b8" stroke-width="3"/></g>
+<g class="s"><rect x="470" y="114" width="40" height="76" fill="none" stroke="#2dd4bf" stroke-width="2"/><text x="470" y="108" font-size="12" fill="#2dd4bf">ID 1</text></g>
+<g class="d"><rect x="470" y="114" width="40" height="76" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/><text x="470" y="100" font-size="12" fill="#fbbf24">ID 1 occluded</text></g></g>
+</svg>
