@@ -1,5 +1,7 @@
 <div align="center">
 
+![Animation of a drone tracking a person, with the text: building computer vision, agentic AI, full-stack apps](./assets/header.svg)
+
 # Aakash Gupta
 
 **Software Developer | AI/ML & Full-Stack Engineer**
